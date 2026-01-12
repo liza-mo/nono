@@ -1,0 +1,1 @@
+что бы запустить  g++ main_non.cpp non.cpp -o pr.exe  
